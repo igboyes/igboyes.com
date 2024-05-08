@@ -1,1 +1,9 @@
-<small class="text-slate-500 ml-2"><slot /></small>
+---
+import Astro from "astro";
+import {formatRelative} from "date-fns";
+
+const { since } = Astro.props;
+const { duration } = formatDistanceToNow(since, {unit: "year", roundingMethod: "round"});
+---
+
+<small class="text-slate-500 ml-2">{duration}</small>
