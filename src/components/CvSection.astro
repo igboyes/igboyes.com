@@ -1,18 +1,18 @@
 ---
 export interface Props {
   title?: string;
-  /** Show the content in a responsive grid at full width. */
-  grid?: boolean;
+  /** Show the content in newspaper-style columns at full width. */
+  columns?: boolean;
 }
 
-const { title, grid = false } = Astro.props;
+const { title, columns = false } = Astro.props;
 ---
 
-<section class:list={["prose px-4 mt-10", { "max-w-none": grid }]}>
+<section class:list={["prose px-4 mt-10", { "max-w-none": columns }]}>
   {title && <h2>{title}</h2>}
   {
-    grid ? (
-      <div class="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
+    columns ? (
+      <div class="gap-10 md:columns-2 xl:columns-3">
         <slot />
       </div>
     ) : (

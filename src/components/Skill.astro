@@ -11,7 +11,7 @@ export interface Props {
 const { title, since, duration } = Astro.props;
 ---
 
-<div class="rounded-lg bg-white p-5 shadow-sm [&>h3]:mt-0 [&>*:last-child]:mb-0">
+<div class="mb-8 break-inside-avoid [&>h3]:mt-0 [&>*:last-child]:mb-0">
   <h3>
     {title}
     {since && <Duration since={since} />}
