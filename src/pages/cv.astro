@@ -15,7 +15,6 @@ const kubernetesDate = new Date(2020,5,1);
       <li>
         <div>
           <h3>Python <Duration since={startOfCareerDate} /></h3>
-          <p></p>
           <p>Deep into asyncio</p>
         </div>
       </li>
@@ -27,7 +26,6 @@ const kubernetesDate = new Date(2020,5,1);
             <p>Jasmine → Jest → Vitest</p>
             <p>Enzyme → React Testing Library</p>
             <p>Webpack → Vite</p>
-          </p>
         </div>
       </li>
       <li>
@@ -40,7 +38,7 @@ const kubernetesDate = new Date(2020,5,1);
       </li>
       <li>
         <div>
-          <h3>Kubernetes <Duration</h3>
+          <h3>Kubernetes <Duration since={kubernetesDate} /></h3>
           <p>Azure flavoured.</p>
           <p>
             Cluster autoscaling, pod autoscaling with <a href="https://keda.sh/"
@@ -93,22 +91,16 @@ const kubernetesDate = new Date(2020,5,1);
       </li>
     </ul>
   </CvSection>
-  <CvSection class="prose px-4">
-    <h2>Experience</h2>
+  <CvSection title="Experience">
     <ul>
       <li>
         <h3 class="mb-0">Canadian Food Inspection Agency</h3>
         <small>2013 - Now</small>
         <p>Yes, I've been here a long time. Call me well-seasoned.</p>
       </li>
-      <li>
-        <h3 class="mb-0">BSc | Biology</h3>
-        <small>2009 - University of Victoria</small>
-      </li>
     </ul>
   </CvSection>
-  <CvSection class="prose px-4">
-    <h2>Education</h2>
+  <CvSection title="Education">
     <ul>
       <li>
         <h3 class="mb-0">MSc | Biology</h3>

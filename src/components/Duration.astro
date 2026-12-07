@@ -1,9 +1,27 @@
 ---
-import Astro from "astro";
-import {formatRelative} from "date-fns";
+import { formatDistanceToNowStrict } from "date-fns";
 
 const { since } = Astro.props;
-const { duration } = formatDistanceToNow(since, {unit: "year", roundingMethod: "round"});
+const duration = since
+  ? formatDistanceToNowStrict(since, { unit: "year", roundingMethod: "round" })
+  : null;
 ---
 
-<small class="text-slate-500 ml-2">{duration}</small>
+<small
+  class="text-slate-500 ml-2"
+  data-since={since ? since.toISOString() : undefined}
+>
+  {duration ?? <slot />}
+</small>
+
+<script>
+  // The build-time value becomes old. Recalculate it in the browser.
+  import { formatDistanceToNowStrict } from "date-fns";
+
+  for (const el of document.querySelectorAll<HTMLElement>("[data-since]")) {
+    el.textContent = formatDistanceToNowStrict(new Date(el.dataset.since!), {
+      unit: "year",
+      roundingMethod: "round",
+    });
+  }
+</script>
