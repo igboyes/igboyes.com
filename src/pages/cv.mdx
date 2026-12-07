@@ -3,6 +3,7 @@ import Duration from "../components/Duration.astro";
 import Header from "../components/Header.astro";
 import Layout from "../layouts/Layout.astro";
 
+export const aiDate = new Date(2024, 11, 1);
 export const startOfCareerDate = new Date(2015, 5, 6);
 export const kubernetesDate = new Date(2020, 5, 1);
 export const postgresDate = new Date(2021, 5, 1);
@@ -11,6 +12,15 @@ export const postgresDate = new Date(2021, 5, 1);
 <Header />
 
 <CvSection title="Skills">
+
+### AI-Assisted Development <Duration since={aiDate} />
+
+Codex and Claude Code.
+
+Custom harnesses and worktree management tooling.
+
+Shared skills, agents, and MCP configuration across tools with
+[skillshare](https://github.com/runkids/skillshare).
 
 ### Python <Duration since={startOfCareerDate} />
 
@@ -40,7 +50,13 @@ Deployed on Azure.
 
 Cluster autoscaling, pod autoscaling with [KEDA](https://keda.sh/).
 
+GitOps with [Flux CD](https://fluxcd.io/).
+
 Local development with [Tilt](https://tilt.dev/).
+
+### Ansible
+
+Configuration management with [Ansible](https://www.ansible.com/).
 
 ### MongoDB <Duration>9 years</Duration>
 
