@@ -1,0 +1,21 @@
+---
+import Duration from "./Duration.astro";
+
+export interface Props {
+  title: string;
+  since?: Date;
+  /** A fixed duration. Use it when the skill is not in current use. */
+  duration?: string;
+}
+
+const { title, since, duration } = Astro.props;
+---
+
+<div class="rounded-lg bg-white p-5 shadow-sm [&>h3]:mt-0 [&>*:last-child]:mb-0">
+  <h3>
+    {title}
+    {since && <Duration since={since} />}
+    {!since && duration && <Duration>{duration}</Duration>}
+  </h3>
+  <slot />
+</div>

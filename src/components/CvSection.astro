@@ -1,8 +1,22 @@
 ---
-const { title } = Astro.props;
+export interface Props {
+  title?: string;
+  /** Show the content in a responsive grid at full width. */
+  grid?: boolean;
+}
+
+const { title, grid = false } = Astro.props;
 ---
 
-<section class="prose px-4 mt-10">
+<section class:list={["prose px-4 mt-10", { "max-w-none": grid }]}>
   {title && <h2>{title}</h2>}
-  <slot />
+  {
+    grid ? (
+      <div class="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
+        <slot />
+      </div>
+    ) : (
+      <slot />
+    )
+  }
 </section>

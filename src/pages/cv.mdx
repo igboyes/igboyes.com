@@ -1,6 +1,6 @@
 import CvSection from "../components/CvSection.astro";
-import Duration from "../components/Duration.astro";
 import Header from "../components/Header.astro";
+import Skill from "../components/Skill.astro";
 import Layout from "../layouts/Layout.astro";
 
 export const aiDate = new Date(2024, 11, 1);
@@ -11,9 +11,21 @@ export const postgresDate = new Date(2021, 5, 1);
 <Layout title="CV | Ian Boyes">
 <Header />
 
-<CvSection title="Skills">
+<CvSection title="Experience">
 
-### AI-Assisted Development <Duration since={aiDate} />
+### Canadian Food Inspection Agency
+
+<small>2013 - Now</small>
+
+- Manage 70 TB of data for an accredited plant virus diagnostic program
+- Develop [Virtool](https://www.virtool.ca), an open-source web application for
+  diagnosing viral infections from next-generation sequencing data
+
+</CvSection>
+
+<CvSection title="Skills" grid>
+
+<Skill title="AI-Assisted Development" since={aiDate}>
 
 Codex and Claude Code.
 
@@ -22,11 +34,15 @@ Custom harnesses and worktree management tooling.
 Shared skills, agents, and MCP configuration across tools with
 [skillshare](https://github.com/runkids/skillshare).
 
-### Python <Duration since={startOfCareerDate} />
+</Skill>
+
+<Skill title="Python" since={startOfCareerDate}>
 
 Extensive experience with asyncio.
 
-### JavaScript <Duration since={startOfCareerDate} />
+</Skill>
+
+<Skill title="JavaScript" since={startOfCareerDate}>
 
 I now use TypeScript exclusively.
 
@@ -38,13 +54,17 @@ Enzyme → React Testing Library
 
 Webpack → Vite
 
-### Styling <Duration since={startOfCareerDate} />
+</Skill>
+
+<Skill title="Styling" since={startOfCareerDate}>
 
 I've extensively used Bootstrap, LESS, SASS, and Styled Components.
 
 I currently use Tailwind.
 
-### Kubernetes <Duration since={kubernetesDate} />
+</Skill>
+
+<Skill title="Kubernetes" since={kubernetesDate}>
 
 Deployed on Azure.
 
@@ -54,20 +74,28 @@ GitOps with [Flux CD](https://fluxcd.io/).
 
 Local development with [Tilt](https://tilt.dev/).
 
-### Ansible
+</Skill>
+
+<Skill title="Ansible">
 
 Configuration management with [Ansible](https://www.ansible.com/).
 
-### MongoDB <Duration>9 years</Duration>
+</Skill>
+
+<Skill title="MongoDB" duration="9 years">
 
 MongoDB taught me the importance of atomicity and consistency. I now prefer
 Postgres.
 
-### Postgres <Duration since={postgresDate} />
+</Skill>
+
+<Skill title="Postgres" since={postgresDate}>
 
 Extensive experience with Postgres.
 
-### CI/CD
+</Skill>
+
+<Skill title="CI/CD">
 
 TravisCI → Drone → GitHub Actions
 
@@ -77,23 +105,15 @@ for automated releases.
 
 For my main project, I now use [Changesets](https://github.com/changesets/changesets).
 
-### Project Management
+</Skill>
+
+<Skill title="Project Management">
 
 I have used many tools, including Jira.
 
 I currently use [Linear](https://linear.app/).
 
-</CvSection>
-
-<CvSection title="Experience">
-
-### Canadian Food Inspection Agency
-
-<small>2013 - Now</small>
-
-- Manage 70 TB of data for an accredited plant virus diagnostic program
-- Develop [Virtool](https://www.virtool.ca), an open-source web application for
-  diagnosing viral infections from next-generation sequencing data
+</Skill>
 
 </CvSection>
 
