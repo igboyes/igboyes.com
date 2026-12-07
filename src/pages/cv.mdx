@@ -7,9 +7,9 @@ import Layout from "../layouts/Layout.astro";
 export const aiDate = new Date(2024, 11, 1);
 export const startOfCareerDate = new Date(2015, 5, 6);
 export const bioinformaticsDate = new Date(2009, 8, 1);
+export const linuxDate = new Date(2009, 0, 1);
 export const dockerDate = new Date(2019, 0, 1);
 export const kubernetesDate = new Date(2020, 5, 1);
-export const postgresDate = new Date(2021, 5, 1);
 export const observabilityDate = new Date(2019, 0, 27);
 
 <Layout title="CV | Ian Boyes">
@@ -54,8 +54,8 @@ Shared skills, agents, and MCP configuration across tools with
 
 <Skill title="Bioinformatics" since={bioinformaticsDate}>
 
-Illumina data handling, quality control, read mapping, de novo assembly,
-custom tool authoring
+[Illumina](https://www.illumina.com/), quality control, read mapping, de novo assembly,
+custom tool authoring, [Nextflow](https://www.nextflow.io/)
 
 </Skill>
 
@@ -72,6 +72,17 @@ TypeScript, React, Vite, Vitest, React Testing Library, Playwright
 [Tailwind](https://tailwindcss.com/)
 
 <Previously items={["Bootstrap", "LESS", "SASS", "Styled Components"]} />
+
+</Skill>
+
+<Skill title="Linux" since={linuxDate}>
+
+[Arch](https://archlinux.org/), [Debian](https://www.debian.org/), [Ubuntu](https://ubuntu.com/)
+
+I run a homelab on Debian with ZFS storage and self-hosted services in Docker.
+
+My daily driver is a [Framework 13](https://frame.work/) laptop running Arch with
+[Sway](https://swaywm.org/).
 
 </Skill>
 
@@ -103,16 +114,12 @@ Docker Compose, multi-stage builds, GitHub Container Registry
 
 </Skill>
 
-<Skill title="MongoDB" duration="9 years">
+<Skill title="Databases" since={startOfCareerDate}>
 
-MongoDB taught me the importance of atomicity and consistency. I now prefer
-Postgres.
+[PostgreSQL](https://www.postgresql.org/), [MongoDB](https://www.mongodb.com/)
 
-</Skill>
-
-<Skill title="Postgres" since={postgresDate}>
-
-Extensive experience with Postgres.
+Nine years of MongoDB taught me the value of atomicity and consistency. I now
+prefer Postgres.
 
 </Skill>
 
