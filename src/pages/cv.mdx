@@ -1,0 +1,98 @@
+import CvSection from "../components/CvSection.astro";
+import Duration from "../components/Duration.astro";
+import Header from "../components/Header.astro";
+import Layout from "../layouts/Layout.astro";
+
+export const startOfCareerDate = new Date(2015, 5, 6);
+export const kubernetesDate = new Date(2020, 5, 1);
+export const postgresDate = new Date(2021, 5, 1);
+
+<Layout title="CV | Ian Boyes">
+<Header />
+
+<CvSection title="Skills">
+
+### Python <Duration since={startOfCareerDate} />
+
+Deep into asyncio
+
+### JavaScript <Duration since={startOfCareerDate} />
+
+I've been riding the JS train for a while.
+
+jQuery → Backbone → React
+
+Jasmine → Jest → Vitest
+
+Enzyme → React Testing Library
+
+Webpack → Vite
+
+### Styling <Duration since={startOfCareerDate} />
+
+Finally understood CSS a few weeks ago.
+
+I've extensively used Bootstrap, LESS, SASS, and Styled Components.
+
+I am currently enjoying Tailwind.
+
+### Kubernetes <Duration since={kubernetesDate} />
+
+Azure flavoured.
+
+Cluster autoscaling, pod autoscaling with [KEDA](https://keda.sh/).
+
+Local development with [Tilt](https://tilt.dev/).
+
+### MongoDB <Duration>9 years</Duration>
+
+Why did I do this?
+
+MongoDB helped me learn why atomicity and consistency are important. I am now
+a firm believer in Postgres.
+
+### Postgres <Duration since={postgresDate} />
+
+I haven't scraped the surface. Looking for opportunities to learn.
+
+### CI/CD
+
+TravisCI → Drone → GitHub Actions
+
+I'm a lover of [Conventional Commits](https://www.conventionalcommits.org/)
+and [Semantic Release](https://semantic-release.gitbook.io/semantic-release/)
+for automated releases.
+
+### Project Management
+
+I've tried almost every tool, including Jira.
+
+I'm on [Linear](https://linear.app/) now and it feels good.
+
+</CvSection>
+
+<CvSection title="Experience">
+
+### Canadian Food Inspection Agency
+
+<small>2013 - Now</small>
+
+Yes, I've been here a long time. Call me well-seasoned.
+
+</CvSection>
+
+<CvSection title="Education">
+
+### MSc | Biology
+
+<small>2013 - University of Victoria</small>
+
+Tried to find something interesting about Douglas fir reproduction using
+transcriptomics.
+
+### BSc | Biology
+
+<small>2009 - University of Victoria</small>
+
+</CvSection>
+</Layout>
