@@ -1,0 +1,12 @@
+---
+export interface Props {
+  /** Technologies that I used in the past, but do not use now. */
+  items: string[];
+}
+
+const { items } = Astro.props;
+---
+
+<p class="text-sm text-slate-500">
+  <span class="font-medium">Previously:</span>{" "}{items.join(", ")}
+</p>

@@ -1,12 +1,15 @@
 import CvSection from "../components/CvSection.astro";
 import Header from "../components/Header.astro";
+import Previously from "../components/Previously.astro";
 import Skill from "../components/Skill.astro";
 import Layout from "../layouts/Layout.astro";
 
 export const aiDate = new Date(2024, 11, 1);
 export const startOfCareerDate = new Date(2015, 5, 6);
+export const dockerDate = new Date(2019, 0, 1);
 export const kubernetesDate = new Date(2020, 5, 1);
 export const postgresDate = new Date(2021, 5, 1);
+export const observabilityDate = new Date(2024, 11, 1);
 
 <Layout title="CV | Ian Boyes">
 <Header />
@@ -44,35 +47,37 @@ Extensive experience with asyncio.
 
 <Skill title="JavaScript" since={startOfCareerDate}>
 
-I now use TypeScript exclusively.
+TypeScript, React, Vite, Vitest, React Testing Library, Playwright
 
-jQuery → Backbone → React
-
-Jasmine → Jest → Vitest
-
-Enzyme → React Testing Library
-
-Webpack → Vite
+<Previously items={["jQuery", "Backbone", "Webpack", "Jasmine", "Jest", "Enzyme"]} />
 
 </Skill>
 
 <Skill title="Styling" since={startOfCareerDate}>
 
-I've extensively used Bootstrap, LESS, SASS, and Styled Components.
+Tailwind
 
-I currently use Tailwind.
+<Previously items={["Bootstrap", "LESS", "SASS", "Styled Components"]} />
+
+</Skill>
+
+<Skill title="Docker" since={dockerDate}>
+
+Docker Compose, multi-stage builds, GitHub Container Registry
 
 </Skill>
 
 <Skill title="Kubernetes" since={kubernetesDate}>
 
-Deployed on Azure.
+Azure Kubernetes Service, [KEDA](https://keda.sh/), [Flux CD](https://fluxcd.io/)
 
-Cluster autoscaling, pod autoscaling with [KEDA](https://keda.sh/).
+<Previously items={["Tilt"]} />
 
-GitOps with [Flux CD](https://fluxcd.io/).
+</Skill>
 
-Local development with [Tilt](https://tilt.dev/).
+<Skill title="Observability" since={observabilityDate}>
+
+[Prometheus](https://prometheus.io/), [Grafana](https://grafana.com/), [Sentry](https://sentry.io/)
 
 </Skill>
 
@@ -97,7 +102,7 @@ Extensive experience with Postgres.
 
 <Skill title="CI/CD">
 
-TravisCI → Drone → GitHub Actions
+I use GitHub Actions.
 
 I use [Conventional Commits](https://www.conventionalcommits.org/)
 and [Semantic Release](https://semantic-release.gitbook.io/semantic-release/)
@@ -105,13 +110,15 @@ for automated releases.
 
 For my main project, I now use [Changesets](https://github.com/changesets/changesets).
 
+<Previously items={["TravisCI", "Drone"]} />
+
 </Skill>
 
 <Skill title="Project Management">
 
-I have used many tools, including Jira.
-
 I currently use [Linear](https://linear.app/).
+
+<Previously items={["Jira"]} />
 
 </Skill>
 
