@@ -1,5 +1,5 @@
 ---
-import { getCollection, getEntryBySlug } from "astro:content";
+import { getCollection, getEntry, render } from "astro:content";
 import { format } from "date-fns";
 import Nav from "../../components/Nav.astro";
 import Layout from "../../layouts/Layout.astro";
@@ -10,7 +10,7 @@ export async function getStaticPaths() {
   return posts.map((post) => {
     return {
       params: {
-        slug: post.slug,
+        slug: post.id,
       },
     };
   });
@@ -18,9 +18,13 @@ export async function getStaticPaths() {
 
 const { slug } = Astro.params;
 
-const entry = await getEntryBySlug("blog", slug);
+const entry = await getEntry("blog", slug!);
 
-const { Content } = await entry.render();
+if (!entry) {
+  throw new Error(`Blog post not found: ${slug}`);
+}
+
+const { Content } = await render(entry);
 ---
 
 <Layout title="Blog">
