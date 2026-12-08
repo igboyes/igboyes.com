@@ -11,6 +11,9 @@ export const linuxDate = new Date(2009, 0, 1);
 export const dockerDate = new Date(2019, 0, 1);
 export const kubernetesDate = new Date(2020, 5, 1);
 export const observabilityDate = new Date(2019, 0, 27);
+export const configurationManagementDate = new Date(2019, 0, 1);
+export const ciCdDate = new Date(2019, 0, 1);
+export const projectManagementDate = new Date(2019, 0, 1);
 
 <Layout title="Ian Boyes">
 <Header />
@@ -116,7 +119,7 @@ Docker Compose, multi-stage builds, GitHub Container Registry
 
 </Skill>
 
-<Skill title="Configuration Management">
+<Skill title="Configuration Management" since={configurationManagementDate}>
 
 [Ansible](https://www.ansible.com/)
 
@@ -133,7 +136,7 @@ prefer Postgres.
 
 </Skill>
 
-<Skill title="CI/CD">
+<Skill title="CI/CD" since={ciCdDate}>
 
 [GitHub Actions](https://github.com/features/actions), [Conventional Commits](https://www.conventionalcommits.org/),
 [Semantic Release](https://semantic-release.gitbook.io/semantic-release/),
@@ -146,7 +149,7 @@ in-app changelog.
 
 </Skill>
 
-<Skill title="Project Management">
+<Skill title="Project Management" since={projectManagementDate}>
 
 [Linear](https://linear.app/)
 
